@@ -5,11 +5,11 @@ Assignment (task2-session6)
 
 Features:
 Menu with three options: Login, Register, Exit.
-Register with a username, an email and a password.
+Register with a username, an email, and a password.
 Login with a username and a password.
 Passwords are stored as bcrypt hashes, never as plain text.
 The password is hidden while you type it.
-Wrong username or wrong password gives the same message: try again login fail.
+A wrong username or wrong password gives the same message: try again login fail.
 Usernames are unique. Registering the same username twice is rejected.
 The program stops cleanly when the input is closed (Ctrl+D or the end of a pipe).
 Requirements
@@ -26,4 +26,10 @@ How it works:
 initDB opens users.db and creates the users table if it does not exist.
 register reads the fields, hashes the password with bcrypt and inserts the user. A duplicate username is reported separately, and any other database error is printed as it is.
 login finds the user by username and compares the typed password with the stored hash using bcrypt.CompareHashAndPassword.
-SQL queries use ? placeholders, so user input is never pasted into the SQL text (this prevents SQL injection).
+SQL queries use? placeholders, so user input is never pasted into the SQL text (this prevents SQL injection).
+
+What I did in this task:
+
+Here, we use a database file to save our users, and if we register a user, it will be saved in that file 
+And to connect my database to the main file, I used AI because I don't know how to do that.
+
